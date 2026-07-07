@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Enoch Liao's CommTeam Resources</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">BCEC Teen Fellowship &middot; Student Ministry</p>
+    <h1>Welcome to Enoch Liao's CommTeam Resources</h1>
+    <p class="lede">
+      A resource for youth counselors to carry the ministry forward. In BCEC's Teen Fellowship,
+      the <strong>Student Ministry Team (SMT)</strong> was students ministering to students,
+      organized into four sub-teams, and the <strong>Communications Team (CommTeam)</strong> was
+      the sub-team that kept everyone informed and made the ministry look and feel welcoming
+      (handbooks, flyers, The Table, the website, Teen Conference registration).
+    </p>
+    <p class="lede">
+      Everything below is a reusable template or framework from the early-2000s through 2013,
+      shared so you can adapt it rather than start from scratch. Browse by category, or use the
+      search box to filter. Open any item to read it, or download it to reuse.
+    </p>
+    <div class="actions">
+      <a class="btn-primary" href="commteam-resources-all.zip" download>Download all resources (ZIP)</a>
+      <span class="count" id="resourceCount"></span>
+    </div>
+    <p class="note">
+      Editable versions are available on request. Please contact Pastor Enoch directly.
+    </p>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="searchbar">
+    <input type="search" id="search" placeholder="Search resources (e.g. handbook, application, retreat, 5 A's)..." aria-label="Search resources" autocomplete="off">
+    <p class="searchhint" id="searchHint"></p>
+  </div>
+  <div id="catalog"></div>
+  <p class="empty" id="emptyState" hidden>No resources match that search. Try a different word.</p>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>(c) 2026 Enoch Y. Liao</p>
+    <p class="fine">Shared as a continuing ministry resource. Please keep names and any personal ministry details confidential.</p>
+  </div>
+</footer>
+
+<script src="resources.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
